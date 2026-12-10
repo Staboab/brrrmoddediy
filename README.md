@@ -5,14 +5,14 @@ The best command line script for roblox
 [![Discord](https://dcbadge.limes.pink/api/server/https://discord.gg/78ZuWSq)](https://discord.gg/78ZuWSq)
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Staboab/brrrmoddediy/refs/heads/master/source"))()
 ```
 
  - 450+ commands
  - Open source
  - 8+ years of development (2018)
  - The code sucks
-
+THIS IS MODIFED NO NO
 ## Developers
 
 **Creator:** [Edge](https://github.com/EdgeIY)
